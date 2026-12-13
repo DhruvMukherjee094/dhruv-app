@@ -10,6 +10,7 @@
 
 # Project
 - Split with friends helps a group trip record shared expenses, see each person's balance, and work out who pays whom to settle up.
+- Live app: https://dhruv-app-tawny.vercel.app
 - `index.html` — the front door; opens the app in a browser.
 - `css/` — styles.
 - `js/` — JavaScript app behavior.
@@ -17,6 +18,6 @@
 - `design/` — design files and notes.
 - `tests/` — test results.
 - Keep it simple: use plain HTML, CSS, and JavaScript files that open in a browser; nothing extra to install.
-- Never put passwords or secret keys in any file.
+- The page may contain the Supabase URL and publishable key: they identify the project, while server rules protect the data; never put a database password or service key in page files.
 - Amounts are whole rupees; do not use paise.
 - All screens follow design/DESIGN.md.
